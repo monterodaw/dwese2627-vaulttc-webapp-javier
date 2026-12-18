@@ -1,6 +1,7 @@
 package org.iesalixar.daw2.javier.dwese_2627_dwese2627_vaulttc_webapp_javier.repositories;
 
-import org.iesalixar.daw2.dwese_2627_dwese2627_vaulttc_webapp_javier.entities.UserProfile;
+import org.iesalixar.daw2.javier.dwese_2627_dwese2627_vaulttc_webapp_javier.entities.Role;
+import org.iesalixar.daw2.javier.dwese_2627_dwese2627_vaulttc_webapp_javier.entities.UserProfile;
 import org.springframework.data.jpa.repository.JpaRepository;
 
 import java.util.Optional;
