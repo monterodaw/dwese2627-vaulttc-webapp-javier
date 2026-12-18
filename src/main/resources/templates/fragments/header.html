@@ -57,8 +57,10 @@
                     <a class="btn btn-outline-primary btn-sm" th:href="@{/login}" th:text="#{msg.nav.login}">Login</a>
                 </div>
 
-                <!-- Usuario y logout (solo si está autenticado) -->
+                <!-- Usuario, perfil y logout (solo si está autenticado) -->
                 <div sec:authorize="isAuthenticated()" class="d-flex align-items-center">
+                    <a class="btn btn-outline-secondary btn-sm me-2" th:href="@{/profile/edit}"
+                       th:text="#{msg.nav.profile}">Mi perfil</a>
                     <span class="me-2 small text-muted">
                         <span th:text="#{msg.nav.welcome}">Bienvenido,</span>
                         <strong sec:authentication="name"></strong>
@@ -66,6 +68,7 @@
                     <form th:action="@{/logout}" method="post" class="m-0">
                         <button type="submit" class="btn btn-outline-danger btn-sm" th:text="#{msg.nav.logout}">Salir</button>
                     </form>
+                </div>
                 </div>
 
             </div>
