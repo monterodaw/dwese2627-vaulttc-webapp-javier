@@ -20,7 +20,7 @@ import java.util.List;
 @AllArgsConstructor
 @Entity
 @Table(name = "games")
-public class Game {
+public class Game  {
 
     //Identificador único
     @Id
